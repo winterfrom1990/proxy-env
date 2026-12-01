@@ -1,0 +1,12 @@
+# OS / editor noise
+Thumbs.db
+.DS_Store
+*.swp
+*~
+
+# secrets — 永远不要把真实 key 提交进来
+.env
+.env.*
+!.env.example
+*.key
+credentials*
